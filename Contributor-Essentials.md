@@ -3,7 +3,7 @@
 - must be working with python version `3.5+`
 - uninstall `pytest-html-reporter` (if installed earlier)
 - clone this github repository
-- replace the line in `pytest.ini` file with this (remove it before commit)
+- replace the last step in `pytest.ini` file with this (remove it before commit)
 ```
 addopts = -vs -rf --html-report=./report
 ```
