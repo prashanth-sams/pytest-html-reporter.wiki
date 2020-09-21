@@ -3,7 +3,7 @@
 - must be working with python version `3.5+`
 - clone this github repository
 - uninstall `pytest-html-reporter` (if installed earlier)
-- install basic libs from the requirements.txt file
+- install basic libs from the `requirements.txt` file
 ```
 pip3 install -r requirements.txt
 ```
