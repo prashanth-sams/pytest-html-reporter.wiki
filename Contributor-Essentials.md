@@ -2,6 +2,11 @@
 - get contributor access from moderator (use gitter chat to get approval)
 - must be working with python version `3.5+`
 - clone this github repository
+- Setup python3 env
+```
+python3 -m venv venv/
+source venv/bin/activate
+``
 - uninstall `pytest-html-reporter` (if installed earlier)
 - install basic libs from the `requirements.txt` file
 ```
