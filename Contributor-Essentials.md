@@ -6,7 +6,7 @@
 ```
 python3 -m venv venv/
 source venv/bin/activate
-``
+```
 - uninstall `pytest-html-reporter` (if installed earlier)
 - install basic libs from the `requirements.txt` file
 ```
