@@ -1,0 +1,2 @@
+- Use PyCharm IDE for better debugging
+- Use keyword `breakpoint()` to stopby
