@@ -10,6 +10,7 @@ source venv/bin/activate
 - uninstall `pytest-html-reporter` (if installed earlier)
 - install basic libs from the `requirements.txt` file
 ```
+pip install --upgrade pip
 pip3 install -r requirements.txt
 ```
 - replace the last step in `pytest.ini` file with this (remove it before commit)
