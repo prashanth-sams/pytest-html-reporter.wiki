@@ -1,3 +1,9 @@
+###
+
+```bash
+pip install --upgrade build twine
+rm -rf build/ dist/ *.egg-info
+```
 
 ### Build Package
 
